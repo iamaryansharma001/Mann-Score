@@ -1,0 +1,14 @@
+.venv
+__pycache__
+*.pyc
+*.zip
+*.step*
+*.bak
+*.ipynb
+*.csv
+ML Project.html
+patch_*.py
+.git
+.env
+*.key
+.gemini_key
